@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.2.3](https://github.com/r00tat/homeassistant-blaulichtsms-alarm/compare/0.2.2...0.2.3) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** bump the dependencies group across 1 directory with 2 updates ([#32](https://github.com/r00tat/homeassistant-blaulichtsms-alarm/issues/32)) ([1508cb5](https://github.com/r00tat/homeassistant-blaulichtsms-alarm/commit/1508cb566018e628c52a24b9e7ed2ecd00170243))
+* **deps:** bump the dependencies group with 2 updates ([#30](https://github.com/r00tat/homeassistant-blaulichtsms-alarm/issues/30)) ([168090d](https://github.com/r00tat/homeassistant-blaulichtsms-alarm/commit/168090dce0e435828db782ecd33c8bcc8e136e53))
+
+
+### Documentation
+
+* Installation über den Marketplace von Home Assistant beschreiben ([#33](https://github.com/r00tat/homeassistant-blaulichtsms-alarm/issues/33)) ([8dea189](https://github.com/r00tat/homeassistant-blaulichtsms-alarm/commit/8dea189564c4c599a9e22345898753ff25efbc31))
+
+
+### Continuous Integration
+
+* bump home-assistant/actions/hassfest ([#34](https://github.com/r00tat/homeassistant-blaulichtsms-alarm/issues/34)) ([a0800dc](https://github.com/r00tat/homeassistant-blaulichtsms-alarm/commit/a0800dc17e3c74a1ab60737f66538a8bb28cd9da))
+
 ## [0.2.2](https://github.com/r00tat/homeassistant-blaulichtsms-alarm/compare/0.2.1...0.2.2) (2026-11-05)
 
 
